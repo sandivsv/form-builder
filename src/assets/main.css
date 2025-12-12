@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+/* small helper */
+.scrollbar-thin::-webkit-scrollbar { height: 8px; width: 8px; }
+.scrollbar-thin { scrollbar-width: thin; }
+.scrollbar-thumb-rounded::-webkit-scrollbar-thumb { border-radius: 8px; }
+.scrollbar-thumb-rounded { scrollbar-color: auto; }
+
+
+.form-light-border {
+  border-color: rgba(0,0,0,0.06); /* subtle light border */
+}
